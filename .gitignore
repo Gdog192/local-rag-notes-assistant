@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# RAG specific
+rag_runs_log.txt
+*.index
+*.faiss
+
+# Models (downloaded automatically)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Cache
+.cache/
+transformers_cache/
+huggingface/
+
+# Logs
+*.log

@@ -1,0 +1,7 @@
+Neural networks are machine learning models made of layers of connected units called neurons. Each neuron takes in numbers, multiplies them by weights, adds a bias, and passes the result through an activation function. By stacking many layers, the network can learn complex patterns in data like images, text, or audio.
+
+Training a neural network means adjusting its weights so that its predictions get closer to the correct answers on a dataset. This is usually done with gradient descent and backpropagation, which compute how much each weight contributed to the error and nudge it in the direction that reduces that error. Over many training steps, the network gradually improves.
+
+Different architectures are good at different tasks. Convolutional neural networks (CNNs) are often used for images because they can detect local features like edges and textures. Recurrent networks and transformers are more common for sequences like text, where the order and relationships between tokens matter. In practice, transformers have become the standard for most language tasks.
+
+When training neural networks, it is important to avoid overfitting, where the model memorizes the training data instead of learning general patterns. Techniques like regularization, dropout, and using a validation set help detect and reduce overfitting. Good data preprocessing and careful hyperparameter tuning also make a big difference in performance.
